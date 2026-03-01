@@ -1,4 +1,10 @@
-# notas_refactorizado.py
+"""
+notas_refactorizado.py
+Autor: Agustín (aluciano98)
+Fecha: 01/03/2026
+Descripción: Programa para mostrar notas de alumnos, calcular medias y evaluar calificaciones.
+             Refactorizado para eliminar código duplicado, mejorar legibilidad y documentado.
+"""
 
 def calcular_media(nota1, nota2, nota3):
     """
